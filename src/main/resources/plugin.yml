@@ -1,0 +1,25 @@
+name: SuperWeaponsYugoslavicSMP
+version: 1.0.0
+main: com.primer.SuperWeaponsYugoslavicSMP
+api-version: '1.21'
+author: pixily
+commands:
+  godmace:
+    description: Daje GOD MACE
+    permission: superweapons.admin
+  godsword:
+    description: Daje GOD SWORD
+    permission: superweapons.admin
+  pixilyrecepiechange:
+    description: Menja ili dodaje bilo koji crafting recept preko GUI-ja
+    aliases: [prc, pcr]
+    permission: superweapons.admin
+  pixily:
+    description: Pixily admin komande (/pixily mode check <player>)
+    permission: superweapons.admin
+  pinvsee:
+    description: Prikazuje ceo inventar, armor i 3x3 crafting grid igraca
+    permission: superweapons.admin
+permissions:
+  superweapons.admin:
+    default: op
